@@ -3,7 +3,7 @@
 **Cybersecurity Researcher · Offensive Security & Threat Analysis · Computer Engineering Student**  
 Concepción, Chile (UTC-3) · Remote-ready (LATAM / Worldwide — open to 24/7 SOC shifts, weekends & holidays)
 
-[LinkedIn](https://www.linkedin.com/in/horacio-navarrete/) · [Hack The Box (`hoxtxn` — Lvl 30+)](https://profile.hackthebox.com/profile/019c7e37-0d4b-708c-88ef-6c9a7cdd081d) · [Email](mailto:ho.navarrete@duocuc.cl)
+[LinkedIn](https://www.linkedin.com/in/horacio-navarrete/) · [Hack The Box (`hoxtxn` — Lvl 30+)](https://profile.hackthebox.com/profile/019c7e37-0d4b-708c-88ef-6c9a7cdd081d)
 
 ---
 
